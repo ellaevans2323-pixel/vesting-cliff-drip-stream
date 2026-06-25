@@ -173,6 +173,10 @@ export TOTAL_DURATION=172800  # ~10 days
 
 ---
 
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). This project follows the [Contributor Covenant Code of Conduct](CODE_OF_CONDUCT.md).
+
 ## License
 
 MIT
